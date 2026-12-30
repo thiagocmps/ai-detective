@@ -1,0 +1,419 @@
+{
+  "Contents": [
+    {
+      "id": "image-0",
+      "title": "Uma sala",
+      "description": "Observe esta imagem e investigue sua origem.",
+      "type": "image",
+      "url": "/dataset/0.jpg",
+      "path": null,
+      "isReal": true,
+      "difficultyLevel": 1,
+      "hints": [
+        "Observe a disposição dos objetos.",
+        "Compare a luz nas diferentes partes da sala.",
+        "Pense no que uma foto pode ou não comprovar sozinha."
+      ],
+      "explanation": "No dataset AI-vs-Real, esta imagem está rotulada como fotografia real (linha 0). A origem documentada é mais confiável do que um detalhe visual isolado.",
+      "source": null,
+      "datasetRow": 0
+    },
+    {
+      "id": "image-6000",
+      "title": "Uma exploradora",
+      "description": "Observe esta imagem e investigue sua origem.",
+      "type": "image",
+      "url": "/dataset/6000.jpg",
+      "path": null,
+      "isReal": false,
+      "difficultyLevel": 1,
+      "hints": [
+        "Observe o estilo da imagem.",
+        "Compare os detalhes do rosto e do cenário.",
+        "Um estilo ilustrado não revela sozinho como a imagem foi produzida."
+      ],
+      "explanation": "No dataset AI-vs-Real, esta imagem está rotulada como gerada por IA (linha 6000). Uma ilustração também pode ser feita por uma pessoa: a origem é o que define a resposta.",
+      "source": null,
+      "datasetRow": 6000
+    },
+    {
+      "id": "image-1",
+      "title": "Um urso",
+      "description": "Observe esta imagem e investigue sua origem.",
+      "type": "image",
+      "url": "/dataset/1.jpg",
+      "path": null,
+      "isReal": true,
+      "difficultyLevel": 2,
+      "hints": [
+        "Observe a textura da pelagem.",
+        "Compare o foco do animal com o fundo.",
+        "Textura convincente não confirma, por si só, a origem."
+      ],
+      "explanation": "O dataset AI-vs-Real classifica esta imagem como fotografia real (linha 1). Mesmo uma imagem convincente precisa de procedência para confirmar sua origem.",
+      "source": null,
+      "datasetRow": 1
+    },
+    {
+      "id": "image-6400",
+      "title": "Uma pessoa entre telas",
+      "description": "Observe esta imagem e investigue sua origem.",
+      "type": "image",
+      "url": "/dataset/6400.jpg",
+      "path": null,
+      "isReal": false,
+      "difficultyLevel": 2,
+      "hints": [
+        "Observe como os elementos do cenário se relacionam.",
+        "Compare a iluminação das telas com o restante da cena.",
+        "Investigue a procedência antes de concluir pelo estilo."
+      ],
+      "explanation": "O dataset AI-vs-Real rotula esta imagem como gerada por IA (linha 6400). Pistas visuais ajudam a investigar, mas não são prova infalível.",
+      "source": null,
+      "datasetRow": 6400
+    },
+    {
+      "id": "image-25",
+      "title": "Uma mesa com comida",
+      "description": "Observe esta imagem e investigue sua origem.",
+      "type": "image",
+      "url": "/dataset/25.jpg",
+      "path": null,
+      "isReal": true,
+      "difficultyLevel": 3,
+      "hints": [
+        "Observe a relação entre os objetos.",
+        "Compare reflexos e sombras.",
+        "Uma imagem de baixa qualidade também pode ser uma foto real."
+      ],
+      "explanation": "O dataset AI-vs-Real identifica esta imagem como fotografia real (linha 25). Aparência e qualidade da foto não bastam para atestar autenticidade.",
+      "source": null,
+      "datasetRow": 25
+    },
+    {
+      "id": "image-6501",
+      "title": "Uma paisagem",
+      "description": "Observe esta imagem e investigue sua origem.",
+      "type": "image",
+      "url": "/dataset/6501.jpg",
+      "path": null,
+      "isReal": false,
+      "difficultyLevel": 3,
+      "hints": [
+        "Observe o ambiente e seus detalhes.",
+        "Compare a iluminação dos elementos.",
+        "Procure o contexto de publicação além da imagem."
+      ],
+      "explanation": "O dataset AI-vs-Real rotula esta paisagem como gerada por IA (linha 6501). Não existe uma pista visual única que sempre determine a resposta.",
+      "source": null,
+      "datasetRow": 6501
+    },
+    {
+      "id": "image-26",
+      "title": "Uma pessoa no mar",
+      "description": "Observe esta imagem e investigue sua origem.",
+      "type": "image",
+      "url": "/dataset/26.jpg",
+      "path": null,
+      "isReal": true,
+      "difficultyLevel": 3,
+      "hints": [
+        "Observe o movimento da água.",
+        "Compare luz e sombras na cena.",
+        "Movimento congelado pode ter aparência inesperada em fotos."
+      ],
+      "explanation": "O dataset AI-vs-Real identifica esta imagem como fotografia real (linha 26). Um aspecto incomum pode ser apenas o instante capturado.",
+      "source": null,
+      "datasetRow": 26
+    },
+    {
+      "id": "image-6700",
+      "title": "Uma cena na neve",
+      "description": "Observe esta imagem e investigue sua origem.",
+      "type": "image",
+      "url": "/dataset/6700.jpg",
+      "path": null,
+      "isReal": false,
+      "difficultyLevel": 4,
+      "hints": [
+        "Observe as formas próximas da figura.",
+        "Compare os limites dos objetos com o fundo.",
+        "Contraste e granulação podem aparecer tanto em fotos quanto em gerações."
+      ],
+      "explanation": "O dataset AI-vs-Real marca esta imagem como gerada por IA (linha 6700). Examinar detalhes é útil, mas a procedência é a evidência decisiva.",
+      "source": null,
+      "datasetRow": 6700
+    },
+    {
+      "id": "image-100",
+      "title": "Uma refeição",
+      "description": "Observe esta imagem e investigue sua origem.",
+      "type": "image",
+      "url": "/dataset/100.jpg",
+      "path": null,
+      "isReal": true,
+      "difficultyLevel": 4,
+      "hints": [
+        "Observe os detalhes da comida.",
+        "Compare a iluminação do primeiro plano e do fundo.",
+        "Não conclua apenas porque algo parece perfeito ou imperfeito."
+      ],
+      "explanation": "O dataset AI-vs-Real classifica esta imagem como fotografia real (linha 100). A resposta diz respeito à origem, não à qualidade da imagem.",
+      "source": null,
+      "datasetRow": 100
+    },
+    {
+      "id": "image-7001",
+      "title": "Uma pessoa trabalhando",
+      "description": "Observe esta imagem e investigue sua origem.",
+      "type": "image",
+      "url": "/dataset/7001.jpg",
+      "path": null,
+      "isReal": false,
+      "difficultyLevel": 5,
+      "hints": [
+        "Observe a relação entre pessoa e objetos.",
+        "Compare reflexos, mãos e iluminação.",
+        "Mesmo uma imagem fotorrealista pode ter origem sintética."
+      ],
+      "explanation": "O dataset AI-vs-Real rotula esta imagem como gerada por IA (linha 7001). Aparência fotográfica não é prova de captura por câmera.",
+      "source": null,
+      "datasetRow": 7001
+    },
+    {
+      "id": "image-3000",
+      "title": "Uma zebra",
+      "description": "Observe esta imagem e investigue sua origem.",
+      "type": "image",
+      "url": "/dataset/3000.jpg",
+      "path": null,
+      "isReal": true,
+      "difficultyLevel": 5,
+      "hints": [
+        "Observe a relação do animal com o ambiente.",
+        "Compare pelagem, vegetação e sombras.",
+        "Mesmo padrões complexos podem existir na natureza."
+      ],
+      "explanation": "O dataset AI-vs-Real marca esta imagem como fotografia real (linha 3000). A procedência importa mais do que julgar apenas padrões visuais.",
+      "source": null,
+      "datasetRow": 3000
+    },
+    {
+      "id": "image-6200",
+      "title": "Um retrato",
+      "description": "Observe esta imagem e investigue sua origem.",
+      "type": "image",
+      "url": "/dataset/6200.jpg",
+      "path": null,
+      "isReal": false,
+      "difficultyLevel": 5,
+      "hints": [
+        "Observe o rosto e o ambiente.",
+        "Compare a luz de diferentes partes da cena.",
+        "Um retrato convincente não revela necessariamente sua origem."
+      ],
+      "explanation": "O dataset AI-vs-Real classifica este retrato como gerado por IA (linha 6200). Investigar a origem evita depender apenas de uma impressão visual.",
+      "source": null,
+      "datasetRow": 6200
+    }
+  ],
+  "Paths": [
+    {
+      "nodeId": "wrong-1",
+      "title": "Vamos investigar",
+      "text": "Ainda não. Reveja a pista e escolha como continuar.",
+      "choices": [
+        {
+          "id": "retry",
+          "label": "Rever o desafio",
+          "nextNode": null,
+          "action": "retry"
+        },
+        {
+          "id": "hint",
+          "label": "Pedir outra pista",
+          "nextNode": "hint-review",
+          "action": "requestHint",
+          "requiresHint": true
+        },
+        {
+          "id": "source",
+          "label": "Investigar a fonte",
+          "nextNode": "source-check",
+          "action": null,
+          "requiresSource": true
+        }
+      ],
+      "id": "2_mstTbzG6Q"
+    },
+    {
+      "nodeId": "wrong-2",
+      "title": "Mais uma pista",
+      "text": "Você pode rever a mesma imagem antes de responder.",
+      "choices": [
+        {
+          "id": "retry",
+          "label": "Tentar novamente",
+          "nextNode": null,
+          "action": "retry"
+        },
+        {
+          "id": "source",
+          "label": "Investigar a fonte",
+          "nextNode": "source-check",
+          "action": null,
+          "requiresSource": true
+        }
+      ],
+      "id": "1zEa73SOmA0"
+    },
+    {
+      "nodeId": "wrong-3",
+      "title": "Última oportunidade",
+      "text": "Reveja as pistas disponíveis antes da última tentativa.",
+      "choices": [
+        {
+          "id": "retry",
+          "label": "Tentar novamente",
+          "nextNode": null,
+          "action": "retry"
+        }
+      ],
+      "id": "kbE7nj-q7B0"
+    },
+    {
+      "nodeId": "hint-review",
+      "title": "O que a pista sugere?",
+      "text": "Compare sua observação com o conteúdo antes de decidir.",
+      "choices": [
+        {
+          "id": "retry",
+          "label": "Voltar ao desafio",
+          "nextNode": null,
+          "action": "retry"
+        }
+      ],
+      "id": "ZMyYLZKluyg"
+    },
+    {
+      "nodeId": "source-check",
+      "title": "Investigue a origem",
+      "text": "Confira quem publicou, quando e com quais evidências.",
+      "choices": [
+        {
+          "id": "open-source",
+          "label": "Abrir a fonte",
+          "nextNode": "source-reflection",
+          "action": "openSource",
+          "requiresSource": true
+        },
+        {
+          "id": "retry",
+          "label": "Voltar ao desafio",
+          "nextNode": null,
+          "action": "retry"
+        }
+      ],
+      "id": "EDazn7l8-Qg"
+    },
+    {
+      "nodeId": "source-reflection",
+      "title": "O que você encontrou?",
+      "text": "Abrir a fonte não garante que o conteúdo seja verdadeiro.",
+      "choices": [
+        {
+          "id": "retry",
+          "label": "Voltar ao desafio",
+          "nextNode": null,
+          "action": "retry"
+        }
+      ],
+      "id": "TUbY-Nfu5cc"
+    },
+    {
+      "nodeId": "round-solved",
+      "title": "Investigação concluída",
+      "text": "Compare sua resposta com a origem documentada.",
+      "choices": [
+        {
+          "id": "continue",
+          "label": "Próximo desafio",
+          "nextNode": null,
+          "action": "nextRound"
+        }
+      ],
+      "id": "bg-vADYqdL0"
+    },
+    {
+      "nodeId": "round-failed",
+      "title": "Vamos aprender juntos",
+      "text": "Reveja a resposta e a explicação antes de avançar.",
+      "choices": [
+        {
+          "id": "continue",
+          "label": "Próximo desafio",
+          "nextNode": null,
+          "action": "nextRound"
+        }
+      ],
+      "id": "5izY3e6Bqak"
+    }
+  ],
+  "Users": [
+    {
+      "name": "Thiago",
+      "username": "thiagodetetive123",
+      "role": "user",
+      "passwordSalt": "6e0b62b6854be54ef28d52bdf380789c",
+      "passwordHash": "48a1251cb1aa8db7e88c74bdcf54fce1ab36ea1d921e44f73e08d1e698b89af6",
+      "reputation": {
+        "current": 5,
+        "history": []
+      },
+      "stats": {
+        "sourceVerificationTotal": 0
+      },
+      "id": "0VX02NairlI"
+    },
+    {
+      "name": "Admin",
+      "username": "admin",
+      "role": "admin",
+      "passwordSalt": "7216d66f21adb93ca17ca42f64573162",
+      "passwordHash": "1ef2bbb335a2870e5d4ed181e6c0bb2fde44f6b72a375972f44cc20d6e8fd6b3",
+      "reputation": {
+        "current": null,
+        "history": []
+      },
+      "stats": {
+        "sourceVerificationTotal": 0
+      },
+      "id": "FhbmKFPtD-U"
+    },
+    {
+      "name": "Thiago Admin",
+      "username": "admin_thiago",
+      "role": "admin",
+      "passwordSalt": "55f6625a249efe0b0de7959d3ca09d72",
+      "passwordHash": "f070450dbc692f219c8a9d9c05d0869d222575dc048916696c8262a15548548e",
+      "reputation": {
+        "current": null,
+        "history": []
+      },
+      "stats": {
+        "sourceVerificationTotal": 0
+      },
+      "id": "iGScVRGkJRM"
+    }
+  ],
+  "Statistics": [
+    {
+      "id": "global",
+      "totalUsers": 3,
+      "totalQuizes": 1,
+      "newsRounds": 0,
+      "sourcesVerified": 0
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
