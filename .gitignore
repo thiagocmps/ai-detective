@@ -1,3 +1,7 @@
 node_modules
+dist
 .vscode
 .env
+AGENTS.md
+json-model.md
+TODO.md
